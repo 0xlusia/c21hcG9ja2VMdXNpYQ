@@ -12,43 +12,43 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Lusia =====
-[1]Lusia       |08:46:04 | 30-12-2026| login OK @lusiamadalifa | score=5120 rank=793
-[1]Lusia       |08:46:04 | 30-12-2026| serverTime=2026-12-30T08:46:03.000Z local=2026-12-30T08:46:04.110Z
+[1]Lusia       |08:43:05 | 31-12-2026| login OK @lusiamadalifa | score=5190 rank=763
+[1]Lusia       |08:43:05 | 31-12-2026| serverTime=2026-12-31T08:43:05.000Z local=2026-12-31T08:43:05.864Z
 --> [1]Lusia menjalankan: Claim Daily
-[1]Lusia       |08:46:06 | 30-12-2026| daily: OK +10 poin score=5130
+[1]Lusia       |08:43:07 | 31-12-2026| daily: OK +10 poin score=5200
 --> [1]Lusia menjalankan: Auto All Tasks (5 pending)
-[1]Lusia       |08:46:08 | 30-12-2026| [1/5] be7ac4e7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/lusiamadalifa/status/2138194309730225256
-[1]Lusia       |08:46:08 | 30-12-2026| delay 10s...
-[1]Lusia       |08:46:21 | 30-12-2026| [2/5] b95dcff5 (repost) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565
-[1]Lusia       |08:46:21 | 30-12-2026| delay 10s...
-[1]Lusia       |08:46:32 | 30-12-2026| [3/5] 6ad47d7e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/lusiamadalifa/status/2138194469470253526
-[1]Lusia       |08:46:32 | 30-12-2026| delay 10s...
-[1]Lusia       |08:46:44 | 30-12-2026| [4/5] a6aa50c6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":20,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/lusiamadalifa/status/2138194770039397415
-[1]Lusia       |08:46:44 | 30-12-2026| delay 10s...
-[1]Lusia       |08:46:55 | 30-12-2026| [5/5] 6c65a8ab (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/lusiamadalifa/status/2138194851327389344
-[1]Lusia       |08:46:55 | 30-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Lusia       |08:46:56 | 30-12-2026| [1/1] be7ac4e7 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138152786185658 | proof=https://x.com/lusiamadalifa/status/2138194627495141817
+[1]Lusia       |08:43:08 | 31-12-2026| [1/5] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/lusiamadalifa/status/2138556199909597096
+[1]Lusia       |08:43:08 | 31-12-2026| delay 10s...
+[1]Lusia       |08:43:19 | 31-12-2026| [2/5] 27da4ad6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/lusiamadalifa/status/2138556024679944417
+[1]Lusia       |08:43:19 | 31-12-2026| delay 10s...
+[1]Lusia       |08:43:31 | 31-12-2026| [3/5] 43e1f4f2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/lusiamadalifa/status/2138556286093927194
+[1]Lusia       |08:43:31 | 31-12-2026| delay 10s...
+[1]Lusia       |08:43:42 | 31-12-2026| [4/5] 59c1ef2b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/lusiamadalifa/status/2138556168162920083
+[1]Lusia       |08:43:42 | 31-12-2026| delay 10s...
+[1]Lusia       |08:43:54 | 31-12-2026| [5/5] 9b749cf7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/lusiamadalifa/status/2138556441647351247
+[1]Lusia       |08:43:54 | 31-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Lusia       |08:43:54 | 31-12-2026| [1/1] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138517313716678 | proof=https://x.com/lusiamadalifa/status/2138556304786566733
 --> [1]Lusia menjalankan: Watch Anime
-[1]Lusia       |08:46:57 | 30-12-2026| watch: semua video sudah completed
+[1]Lusia       |08:43:55 | 31-12-2026| watch: semua video sudah completed
 --> [1]Lusia menjalankan: Read Article
-[1]Lusia       |08:46:57 | 30-12-2026| news: 38/38 artikel selesai dibaca
-[1]Lusia       |08:46:58 | 30-12-2026| mint eligibility: {"userId":"1838337847885205505","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@lusiamadalifa","status":"submitted","revision":"b7acfa35-efb8-4227-9a37-77b9e9b6
-[1]Lusia       |08:46:58 | 30-12-2026| news: semua artikel sudah dibaca
+[1]Lusia       |08:43:55 | 31-12-2026| news: 38/38 artikel selesai dibaca
+[1]Lusia       |08:43:56 | 31-12-2026| mint eligibility: {"userId":"1838337847885205505","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@lusiamadalifa","status":"submitted","revision":"b7acfa35-efb8-4227-9a37-77b9e9b6
+[1]Lusia       |08:43:56 | 31-12-2026| news: semua artikel sudah dibaca
 --> [1]Lusia menjalankan: Quiz Anime
 --> [1]Lusia menjalankan: Music Missions (realtime, bisa lama!)
-[1]Lusia       |08:46:59 | 30-12-2026| music: kedua misi sudah tercapai, stop
-[1]Lusia       |08:46:59 | 30-12-2026| mission music-listens-10: sudah diklaim
-[1]Lusia       |08:46:59 | 30-12-2026| mission music-minutes-30: sudah diklaim
-[1]Lusia       |08:46:59 | 30-12-2026| mission anime-completed-3: sudah diklaim
+[1]Lusia       |08:43:56 | 31-12-2026| music: kedua misi sudah tercapai, stop
+[1]Lusia       |08:43:57 | 31-12-2026| mission music-listens-10: sudah diklaim
+[1]Lusia       |08:43:57 | 31-12-2026| mission music-minutes-30: sudah diklaim
+[1]Lusia       |08:43:57 | 31-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Lusia menjalankan: Claim Missions
-[1]Lusia       |08:47:00 | 30-12-2026| mission music-listens-10: sudah diklaim
-[1]Lusia       |08:47:00 | 30-12-2026| mission music-minutes-30: sudah diklaim
-[1]Lusia       |08:47:00 | 30-12-2026| mission anime-completed-3: sudah diklaim
+[1]Lusia       |08:43:57 | 31-12-2026| mission music-listens-10: sudah diklaim
+[1]Lusia       |08:43:57 | 31-12-2026| mission music-minutes-30: sudah diklaim
+[1]Lusia       |08:43:57 | 31-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Lusia menjalankan: Check Eligibility
 
 --- eligibility [1]Lusia ---
-  @lusiamadalifa | score=5120 rank=793
-  tasks    [###-----------------] 1/6
+  @lusiamadalifa | score=5190 rank=763
+  tasks    [##########----------] 5/10
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -59,17 +59,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Lusia menjalankan: Read Manga
-[1]Lusia       |08:47:02 | 30-12-2026| manga: 0/13 chapter belum completed
+[1]Lusia       |08:43:59 | 31-12-2026| manga: 0/13 chapter belum completed
 --> [1]Lusia menjalankan: Get Gift
-[1]Lusia       |08:47:04 | 30-12-2026| gift: 3/12 belum diterima
-[1]Lusia       |08:47:04 | 30-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Lusia       |08:47:07 | 30-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Lusia       |08:47:09 | 30-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lusia       |08:44:00 | 31-12-2026| gift: 3/12 belum diterima
+[1]Lusia       |08:44:01 | 31-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lusia       |08:44:03 | 31-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lusia       |08:44:05 | 31-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Lusia menjalankan: Setup Profile
-[1]Lusia       |08:47:12 | 30-12-2026| profile: bio="https://x.com/lusiamadalifa" fav=kagura rewardAt=1791690071
-[1]Lusia       |08:47:12 | 30-12-2026| profile: bonus sudah diklaim, skip
+[1]Lusia       |08:44:08 | 31-12-2026| profile: bio="https://x.com/lusiamadalifa" fav=kagura rewardAt=1791690071
+[1]Lusia       |08:44:08 | 31-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Lusia menjalankan: Bind Wallet
-[1]Lusia       |08:47:12 | 30-12-2026| wallet: sudah terikat hn8sFGd71h... (solana)
+[1]Lusia       |08:44:08 | 31-12-2026| wallet: sudah terikat hn8sFGd71h... (solana)
 
 == RINGKASAN ==
 - Lusia: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
